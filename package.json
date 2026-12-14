@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "playwright": "^1.65.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6"
+  },
+  "scripts": {
+    "test:login": "npx playwright test scr/specs/loginPage.spec.ts"
+  }
+}
