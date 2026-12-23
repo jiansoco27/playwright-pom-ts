@@ -164,3 +164,4 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+/scr/fixtures/credentials.json
