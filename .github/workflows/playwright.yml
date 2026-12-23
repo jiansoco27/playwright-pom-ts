@@ -32,9 +32,9 @@ jobs:
       - name: Run Playwright tests
         run: npx playwright test --project=chromium
         env:
-          ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME }}
+          ADMIN_USERNAME: ${{ vars.ADMIN_USERNAME }}
           ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
-          USER_USERNAME: ${{ secrets.USER_USERNAME }}
+          USER_USERNAME: ${{ vars.USER_USERNAME }}
           USER_PASSWORD: ${{ secrets.USER_PASSWORD }}
 
       # Report
